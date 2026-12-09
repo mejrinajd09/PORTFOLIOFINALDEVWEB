@@ -1,0 +1,253 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+:root {
+    --rouge-sang: #9E0E1A;
+    --rouge-fonce: #6E0710;
+    --blanc-neige: #FAFAFC;
+    --blanc-pur: #FFFFFF;
+    --encre: #1C191A;
+    --bordure: #E2D5D7;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--encre);
+    background-color: var(--blanc-neige);
+}
+
+header {
+    background-color: var(--rouge-sang);
+    color: var(--blanc-pur);
+    padding: 20px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--blanc-pur);
+}
+
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+nav a {
+    color: var(--blanc-pur);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+nav a:hover {
+    color: var(--bordure);
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: var(--rouge-sang);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    background-color: var(--blanc-pur);
+    border: 2px solid var(--bordure);
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.presentation img {
+    width: 160px;
+    border-radius: 10px;
+    border: 2px solid var(--rouge-sang);
+}
+
+.presentation p {
+    flex: 1;
+}
+
+section ul {
+    padding-left: 24px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+section strong {
+    color: var(--rouge-sang);
+}
+
+.projets {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.projet {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--blanc-pur);
+    border: 2px solid var(--bordure);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.projet.vedette {
+    grid-column: span 2;
+}
+
+.projet h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: var(--rouge-sang);
+}
+
+.projet p {
+    margin-bottom: 20px;
+}
+
+.projet a {
+    margin-top: auto;
+    color: var(--rouge-sang);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.projet a:hover {
+    color: var(--rouge-fonce);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--blanc-pur);
+}
+
+th, td {
+    border: 2px solid var(--bordure);
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--rouge-sang);
+    color: var(--blanc-pur);
+}
+
+#contact {
+    background-color: var(--blanc-pur);
+    border: 2px solid var(--bordure);
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 700;
+    color: var(--rouge-sang);
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    padding: 10px;
+    background-color: var(--blanc-neige);
+    color: var(--encre);
+    border: 2px solid var(--bordure);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+.choix-groupe label {
+    font-weight: 400;
+    color: var(--encre);
+    margin-right: 16px;
+}
+
+.choix-groupe p {
+    font-weight: 700;
+    color: var(--rouge-sang);
+    margin-bottom: 8px;
+}
+
+button {
+    align-self: flex-end;
+    background-color: var(--rouge-sang);
+    color: var(--blanc-pur);
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+button:hover {
+    background-color: var(--rouge-fonce);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--rouge-sang);
+    color: var(--blanc-pur);
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .presentation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .projets {
+        grid-template-columns: 1fr;
+    }
+
+    .projet.vedette {
+        grid-column: span 1;
+    }
+}
